@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: se223.contra.PlayerAimingTest
+-------------------------------------------------------------------------------
+Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.073 s -- in se223.contra.PlayerAimingTest
